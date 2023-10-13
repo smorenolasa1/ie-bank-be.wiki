@@ -104,14 +104,17 @@ The application must interact with the back-end via HTTP requests to retrieve an
 
 _User Interface (UI):_
 > The primary interface for users to interact with the application. It provides a web-based front-end for creating and managing bank accounts.
+
 > Interfaces with: Back-end API for data retrieval and updates.
 
 _External Interfaces:_
 > Back-End API (Application Programming Interface): The API interface that serves as a bridge between the front-end and back-end components. It handles user requests, data processing, and database interactions.
+
 > Interfaces with: Front-end UI for user interaction & PostgreSQL Database for data storage and retrieval.
 
 _PostgreSQL Database:_
 > The database where account information is stored. 
+
 > Interfaces with: Back-end API for data storage and retrieval.
 
 _GitHub:_
@@ -122,7 +125,7 @@ _GitHub:_
 - The infrastructure will interface with Azure CLI and Azure Bicep for resource provisioning & utilize environment variables for configuring web app settings.
 
 
-**Non-Functional Requirements**
+**7. Non-Functional Requirements**
 - The front-end must load quickly and respond to user actions promptly. It must ensure secure communication with the back-end and protect sensitive user data. The application should be scalable to accommodate future growth. The front-end should have an intuitive and user-friendly design.
 - - System Maintenance and Support:
 Regular maintenance and updates will be required to keep the application secure and up to date.
@@ -141,7 +144,7 @@ Monitoring for resource performance and cost management.
 Environment-specific configurations for development and production.
 
 
-**Software Modelling**
+**8. Software Modelling**
 Use cases may include customer login, account management, and transactions.
 Sequential models outline the flow of actions for each use case.
 - Use Case and Sequential Model Use cases may include "View Accounts," "Test Connection," etc. Sequential models outline the flow of actions for each use case.
@@ -151,7 +154,28 @@ API Service Class: interacts with the back-end services via HTTP requests, fetch
 
 - Database Modelling User Data: may include username, email, user Id etc. Account Information: contains details such as account name, account number, balance, currency, and country. Local Cache: the front-end employs a local data cache to store temporary data or improve application performance.
 
-**Software Quality Assurance (SQA) Requirements:**
+_Summary:_ This use case allows users to access the homepage, which provides options to view accounts and test the connection to the backend system.
+
+_Basic Flow:_
+> 1. The use case begins when a user accesses the homepage.
+
+> 2. The user is presented with options to view accounts or test the connection.
+
+> 3. If the user selects "View Accounts," the system displays a page listing account details, including Account Name, Account Number, Account Balance, Account Currency, Country, and Account Status.
+
+> 4. If the user chooses to "Test Connection," the system checks the connection to the backend.
+
+_Alternative Flows:_
+> Step 4: In the event of connection issues during the "Test Connection" process, the system handles the error and provides relevant feedback.
+
+> Postconditions: Users can view account details and test the connection to the backend system.
+
+_Business Rules:_
+> The web application does not require a username and password for access.
+
+> The account page displays account information, including Account Name, Account Number, Account Balance, Account Currency, Country, and Account Status.
+
+**9. Software Quality Assurance (SQA) Requirements:**
 Conduct thorough testing, including unit, integration, and user acceptance testing.
 Implement automated testing tools and frameworks.
 
