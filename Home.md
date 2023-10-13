@@ -84,11 +84,6 @@ The application must interact with the back-end via HTTP requests to retrieve an
 
 
 **Non-Functional Requirements**
-Performance: The application must load quickly and respond promptly.
-Security: Ensure secure communication and data protection.
-Scalability: The application should be scalable to accommodate future growth.
-Usability: The interface should be intuitive and user-friendly.
-Maintainability: Regular maintenance and updates are required for security and functionality.
 - The front-end must load quickly and respond to user actions promptly. It must ensure secure communication with the back-end and protect sensitive user data. The application should be scalable to accommodate future growth. The front-end should have an intuitive and user-friendly design.
 - - System Maintenance and Support:
 Regular maintenance and updates will be required to keep the application secure and up to date.
