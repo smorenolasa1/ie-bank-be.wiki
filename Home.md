@@ -17,6 +17,19 @@ Welcome to the ie-bank wiki!
 
 **Introduction:**
 The purpose of this document is to provide a comprehensive Software Requirements Specification (SRS) for the IE Bank Corp application. This document outlines the requirements for the entire project, including the front-end, back-end, and infrastructure components.
+_Why the Software (Upgrade) is Being Developed:_
+The software is being developed to enhance the IE Bank Corp's account management system, addressing business analysts' requirements and resolving existing technical debt. 
+
+_Most Important Features and Capabilities:_
+- Homepage: A user-friendly homepage accessible at the root URL, providing a more engaging starting point for users.
+- Account Data Enhancement: Users can now input the "country" field when creating new bank accounts.
+- Technical Debt Resolution: including documentation, unit and functional tests, the Git Feature workflow, Azure Application Insights integration for monitoring, and the deployment of a UAT environment.
+
+_Objectives of the Software Project:_
+The software project intends to achieve the following objectives:
+- Feature Enhancement: Deliver new functionalities requested by business analysts to improve the bank account management system's capabilities.
+- Technical Debt Reduction: Address technical debt, enhance software reliability, and maintainability through documentation and testing.
+- UAT Environment Deployment: Set up a User Acceptance Testing (UAT) environment to rigorously test the software before it's released into production, ensuring high-quality and reliable software.
 
 **Project Overview:**
 The IE Bank Corp application is a web-based platform designed to provide users with a seamless banking experience. It consists of three main components: the front-end, back-end, and infrastructure.
