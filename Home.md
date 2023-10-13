@@ -3,17 +3,17 @@ Welcome to the ie-bank-be wiki!
 # Software Requirements Specification (SRS) for IE Bank Corp Application:
 
 ## Table of Contents:
-### Introduction
-### Project Overview
-### Constraints
-### General System Description
-### Functional Requirements
-### Interface Requirements
-### Non-Functional Requirements
-### Software Modelling
-### Software Quality Assurance (SQA) Requirements
-### Git Feature Workflow Strategy
-### Appendix A: Branch Protection Rules
+1. Introduction
+2. Project Overview
+3. Constraints
+4. General System Description
+5. Functional Requirements
+6. Interface Requirements
+7. Non-Functional Requirements
+8. Software Modelling
+9. Software Quality Assurance (SQA) Requirements
+10. Git Feature Workflow Strategy
+11. Appendix A: Branch Protection Rules
 
 **Introduction:**
 The purpose of this document is to provide a comprehensive Software Requirements Specification (SRS) for the IE Bank Corp application. This document outlines the requirements for the entire project, including the front-end, back-end, and infrastructure components.
