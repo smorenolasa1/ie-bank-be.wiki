@@ -117,12 +117,14 @@ API Service Class: interacts with the back-end services via HTTP requests, fetch
 **Software Quality Assurance (SQA) Requirements:**
 Conduct thorough testing, including unit, integration, and user acceptance testing.
 Implement automated testing tools and frameworks.
+
 FRONT-END:
 Conduct thorough testing to ensure the front-end functions as expected. Perform unit testing, integration testing, and user acceptance testing.
 - Test Plan Unit Testing: to validate individual components of the application, ensuring they perform as expected, we can use: 
 - - Integration Testing: to validate the interaction between various components within the front-end. 
 - - User Acceptance Testing (UAT): evaluates the front-end application's functionality from an end-user perspective. 
 - - Test cases: homepage display, view accounts functionality, test connection feature.
+
 BACK-END:
 Unit tests and functional tests for the backend code. Continuous integration using GitHub Actions. Azure Application Insights for monitoring.
 - Test Plan:
