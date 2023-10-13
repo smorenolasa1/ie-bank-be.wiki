@@ -15,7 +15,7 @@ Welcome to the ie-bank wiki!
 10. Git Feature Workflow Strategy
 11. Appendix A: Branch Protection Rules
 
-**Introduction:**
+**1. Introduction:**
 The purpose of this document is to provide a comprehensive Software Requirements Specification (SRS) for the IE Bank Corp application. This document outlines the requirements for the entire project, including the front-end, back-end, and infrastructure components.
 _Why the Software (Upgrade) is Being Developed:_
 The software is being developed to enhance the IE Bank Corp's account management system, addressing business analysts' requirements and resolving existing technical debt. 
@@ -31,22 +31,20 @@ The software project intends to achieve the following objectives:
 - Technical Debt Reduction: Address technical debt, enhance software reliability, and maintainability through documentation and testing.
 - UAT Environment Deployment: Set up a User Acceptance Testing (UAT) environment to rigorously test the software before it's released into production, ensuring high-quality and reliable software.
 
-**Project Overview:**
+**2. Project Overview:**
 The IE Bank Corp application is a web-based platform designed to provide users with a seamless banking experience. It consists of three main components: the front-end, back-end, and infrastructure.
 
-**Constraints:**
-The project must adhere to the following constraints:
-
+**3. Constraints:**
+Preferred Software Programming Language: The front-end uses Vue.js, and the back-end is developed in Python.
 - Front-end and back-end are developed using Vue.js and Python, respectively.
 Compatibility constraints: The application must work with Node v18.17.1, npm 9.6.7, and Python 3.8.
+- Infrastructure Deployment: The infrastructure is hosted on Azure cloud services, limiting the project's hosting options to the Azure environment.
 
-- Infrastructure is deployed on Azure cloud services.
-
-**General System Description:**
+**4. General System Description:**
 The IE Bank Corp application offers a web-based interface that allows users to interact with their banking services. The system comprises the front-end, back-end, and cloud infrastructure components.
 The system architecture follows a client-server model. The Vue.js framework is used for the front-end, Python for the back-end, and Azure cloud services for infrastructure. The application will be deployed in different environments, including development, testing, and production. GitHub Actions will be used for continuous integration and continuous deployment (CI/CD).
 
-The FRONT-END is a web-based user interface that allows users to interact with the IE Bank application. It serves as the primary gateway for users to access and manage their accounts:
+The FRONT-END is a web-based user interface that allows users to interact with the IE Bank application. It serves as the primary gateway for users to access and manage their accounts. It provides functions for displaying account information, adding a country field, and testing connections. It interfaces with the back-end for data retrieval and submission.
 - - System:
 The front-end system includes the following components:
 User interface components developed with Vue.js.
@@ -58,7 +56,7 @@ The Vue.js framework is used to create a responsive and interactive user interfa
 The front-end will be deployed to different environments, including development, testing, and production.
 GitHub Actions will be used for continuous integration and continuous deployment (CI/CD).
 
-The BACK-END system acts as the central component of the IE Bank application. It processes incoming requests, communicates with the database, and returns data to the front-end:
+The BACK-END system acts as the central component of the IE Bank application. It processes incoming requests, communicates with the database, and returns data to the front-end. It exposes APIs to the front-end for account operations and interacts with the database to manage account information.
 - - System:
 Development environment: Local development with SQLite
 Production environment: Azure App Service with PostgreSQL
@@ -68,18 +66,21 @@ Codebase is managed on GitHub.
 Deployment environments include local development, UAT, and production.
 Azure Application Insights is used for monitoring.
 
-
-The INFRASTRUCTURE system is responsible for provisioning and managing the cloud resources required for hosting and running the front-end and back-end of the IE Bank application:
+The INFRASTRUCTURE system is responsible for the deployment and management of the application environment. It manages the cloud resources required for hosting and running the front-end and back-end of the IE Bank application:
 - - System Development environment: Local development using Azure CLI and Bicep. Production environment: Microsoft Azure cloud platform.
 - - System Architecture Design Utilizes Azure resources to host the web app services and database. Uses Azure Bicep templates for infrastructure as code.
 - - Release Strategy & Environments Design Codebase is managed on GitHub. Deployment environments include local development and Azure cloud for production. GitHub Actions are used for CI/CD.
 
-**Functional Requirements**
+To summarize, 
+The interfaces between these components include HTTP-based communication from the front-end to the back-end for data retrieval and submission. The infrastructure component interfaces with Azure services and resources, providing the necessary environment for the front-end and back-end to operate effectively.
+
+**5. Functional Requirements**
 The application must provide the following functionality:
 - Display a user-friendly homepage for customers.
 - Allow customers to view their accounts, including account details and balances.
 - Provide a test connection feature to display environment information.
-- Implement necessary banking operations (e.g., deposits, withdrawals).
+- Implement necessary banking operations.
+- Add country field when creating new account
 
 The FRONT-END must provide the following functionality: Display a homepage when users access the root URL. Allow users to view accounts, including account name, account number, account balance, account currency, and country. Provide a test connection feature to display environment information from the back-end.
 
@@ -87,6 +88,16 @@ The BACK-END must provide the following functionality: Create and manage bank ac
 
 The INFRASTRUCTURE must provide the following functionality: Provision Azure resources for the front-end and back-end. Set up Azure App Service Plans for hosting web apps. Create Azure App Services for the front-end and back-end. Provision an Azure Database to store data. Configure environment variables for different deployment environments. Enable CI/CD for automatic deployment.
 
+_Processing requirements:_
+> Validity checks on inputs are carried out.
+
+> Sequence of operations: Create, Read, Update, Delete (CRUD) operations on account data.
+
+> Error handling for incorrect inputs and database issues.
+
+> Responses to abnormal situations, such as displaying error messages.
+
+> Degraded operations: The system should provide a basic interface even if the connection to the back-end is unavailable.
 
 **Interface Requirements:**
 The application must interact with the back-end via HTTP requests to retrieve and display account information. User interfaces must be responsive and user-friendly.
