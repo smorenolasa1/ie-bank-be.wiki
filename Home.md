@@ -1,4 +1,4 @@
-Welcome to the ie-bank-be wiki!
+Welcome to the ie-bank wiki!
 
 # Software Requirements Specification (SRS) for IE Bank Corp Application:
 
