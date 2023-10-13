@@ -105,8 +105,11 @@ Environment-specific configurations for development and production.
 **Software Modelling**
 Use cases may include customer login, account management, and transactions.
 Sequential models outline the flow of actions for each use case.
-- Use Case and Sequential Model Use cases may include "View Accounts," "Test Connection," etc. Sequential models outline the flow of actions for each use case. - Class Model State Management Class for managing the application state, including user date, session information, and global application variables. 
+- Use Case and Sequential Model Use cases may include "View Accounts," "Test Connection," etc. Sequential models outline the flow of actions for each use case.
+
+- Class Model State Management Class for managing the application state, including user date, session information, and global application variables. 
 API Service Class: interacts with the back-end services via HTTP requests, fetching and sending data to and from the server. 
+
 - Database Modelling User Data: may include username, email, user Id etc. Account Information: contains details such as account name, account number, balance, currency, and country. Local Cache: the front-end employs a local data cache to store temporary data or improve application performance.
 
 **Software Quality Assurance (SQA) Requirements:**
