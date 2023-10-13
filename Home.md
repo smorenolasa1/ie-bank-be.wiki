@@ -99,10 +99,25 @@ _Processing requirements:_
 
 > Degraded operations: The system should provide a basic interface even if the connection to the back-end is unavailable.
 
-**Interface Requirements:**
+**6. Interface Requirements:**
 The application must interact with the back-end via HTTP requests to retrieve and display account information. User interfaces must be responsive and user-friendly.
 
-- The front-end will interact with the back-end via HTTP requests to retrieve and display account information & user interfaces must be responsive and user-friendly.
+_User Interface (UI):_
+> The primary interface for users to interact with the application. It provides a web-based front-end for creating and managing bank accounts.
+> Interfaces with: Back-end API for data retrieval and updates.
+
+_External Interfaces:_
+> Back-End API (Application Programming Interface): The API interface that serves as a bridge between the front-end and back-end components. It handles user requests, data processing, and database interactions.
+> Interfaces with: Front-end UI for user interaction & PostgreSQL Database for data storage and retrieval.
+
+_PostgreSQL Database:_
+> The database where account information is stored. 
+> Interfaces with: Back-end API for data storage and retrieval.
+
+_GitHub:_
+> The source code repository and workflow automation platform used for version control and (CI/CD).
+
+- The front-end will interact with the back-end via HTTP requests to retrieve and display account information.
 - The back-end will expose a restful API for communication with the front-end & interface with the database to store and retrieve account information.
 - The infrastructure will interface with Azure CLI and Azure Bicep for resource provisioning & utilize environment variables for configuring web app settings.
 
