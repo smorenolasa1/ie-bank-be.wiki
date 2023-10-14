@@ -176,7 +176,7 @@ _Business Rules:_
 > The account page displays account information, including Account Name, Account Number, Account Balance, Account Currency, Country, and Account Status.
 
 **9. Software Quality Assurance (SQA) Requirements:**
-Conduct thorough testing, including unit, integration, and user acceptance testing.
+Conducted thorough testing, including unit, integration, and user acceptance testing.
 Implement automated testing tools and frameworks.
 
 FRONT-END:
