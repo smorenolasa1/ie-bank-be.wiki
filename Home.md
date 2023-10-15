@@ -205,6 +205,19 @@ Automated deployment using GitHub Actions. GitHub Secrets for secure credential 
 Git Feature Workflow Strategy
 The Git Feature workflow is adopted for code development and collaboration.
 Branch protection rules are configured in the repository to ensure code quality and collaboration standards.
-13. Appendix A: Branch Protection Rules
-This section provides details on the branch protection rules defined in the GitHub repository for code quality and collaboration standards.
-By incorporating these sections into your SRS, you provide a comprehensive and structured document that communicates the project's requirements, constraints, and development strategy effectively. It serves as a reference point for all team members, ensuring a shared understanding of the project's scope and goals.
+Git Feature Workflow
+
+The Git Feature Workflow has been chosen to optimize our development processes, offering a structured framework for organizing work into feature branches. It prioritizes efficient code reviews and contributes to maintaining a stable and dependable codebase. This workflow places strong emphasis on code quality, teamwork, and effective release management.
+
+In this workflow:
+- Feature Branches: Feature branches are employed to isolate and develop new features or tasks independently.
+
+- Pull Requests (PRs): Pull Requests are initiated to facilitate code review and merging of changes into the main codebase.
+
+- Code Reviews: Code reviews are a critical component in upholding code quality and ensuring that the highest standards are maintained.
+
+- Continuous Integration (CI): Continuous Integration tools are integrated to automate testing and deployment processes, enhancing efficiency and reliability.
+
+- Release Management: The workflow incorporates systematic release preparation, guaranteeing a stable and dependable product for our customers.
+
+This strategic approach not only streamlines our development lifecycle but also encourages effective collaboration within our development team. Ultimately, it enables us to deliver a robust and dependable Bank Account Management System that meets the evolving needs of our users.
