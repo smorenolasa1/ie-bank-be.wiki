@@ -37,7 +37,7 @@ The IE Bank Corp application is a web-based platform designed to provide users w
 **3. Constraints:**
 Preferred Software Programming Language: The front-end uses Vue.js, and the back-end is developed in Python.
 - Front-end and back-end are developed using Vue.js and Python, respectively.
-Compatibility constraints: The application must work with Node v18.17.1, npm 9.6.7, and Python 3.8.
+Compatibility constraints: The application must work with Node v18.17.1, npm 9.6.7, and Python 3.8. We will also need: Git, Python, Flask, GitHub, PostgreSQL database and Azure Service Principal
 - Infrastructure Deployment: The infrastructure is hosted on Azure cloud services, limiting the project's hosting options to the Azure environment.
 
 **4. General System Description:**
